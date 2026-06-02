@@ -11,15 +11,15 @@ import { baseUrl } from './sitemap'
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: 'Next.js Portfolio Starter',
-    template: '%s | Next.js Portfolio Starter',
+    default: 'Dinkar Sable — Designer & Framer Expert',
+    template: '%s | Dinkar Sable',
   },
-  description: 'This is my portfolio.',
+  description: 'Design engineer shipping fast, founder-friendly websites end to end — design, build, launch. Framer, Next.js, Tailwind.',
   openGraph: {
-    title: 'My Portfolio',
-    description: 'This is my portfolio.',
+    title: 'Dinkar Sable — Designer & Framer Expert',
+    description: 'Design engineer shipping fast, founder-friendly websites end to end.',
     url: baseUrl,
-    siteName: 'My Portfolio',
+    siteName: 'Dinkar Sable',
     locale: 'en_US',
     type: 'website',
   },
